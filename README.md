@@ -29,7 +29,7 @@ Agencies can benefit from strategic product placement analysis to optimize adver
 
 ## 🔗 Live Tableau Dashboard
 
-👉 **[View Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/radha.sengar/viz/DataAnalyticsproject_17721267059890/StrategicProductPlacementAnalysis)**
+👉 **[View Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/manish.sharma6904/viz/StrategicProductPlacementAnalysis-BYMANISH/Dashboard1)**
 
 ---
 
@@ -109,7 +109,7 @@ A Flask web application was developed that embeds the Tableau dashboard and stor
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/your-username/Strategic-Product-Placement-Analysis.git
+git clone https://github.com/m4nisharma/strategic-product-placement-analysis.git
 cd Strategic-Product-Placement-Analysis
 
 # 2. Create virtual environment
